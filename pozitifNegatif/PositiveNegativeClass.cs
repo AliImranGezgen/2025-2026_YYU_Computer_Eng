@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-internal class Pozitifnegatif
+internal class PositiveNegativeClass
 {
     public void kontrol(int a)
     {
